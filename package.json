@@ -1,0 +1,12 @@
+{
+  "name": "chat-bot",
+  "version": "1.0.0",
+  "description": "Simple chat bot system",
+  "main": "backend/app.py",
+  "scripts": {
+    "start": "python backend/app.py",
+    "test": "pytest tests/"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

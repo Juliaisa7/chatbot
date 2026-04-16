@@ -1,0 +1,52 @@
+[
+  {
+    "type": "user",
+    "message": "oi",
+    "timestamp": "2026-04-16T11:21:06.874817"
+  },
+  {
+    "type": "bot",
+    "message": "Ol\u00e1! Como posso ajudar?",
+    "timestamp": "2026-04-16T11:21:06.874852"
+  },
+  {
+    "type": "user",
+    "message": "oi",
+    "timestamp": "2026-04-16T11:21:50.864762"
+  },
+  {
+    "type": "bot",
+    "message": "Ol\u00e1! Como posso ajudar?",
+    "timestamp": "2026-04-16T11:21:50.865876"
+  },
+  {
+    "type": "user",
+    "message": "tudo bem?",
+    "timestamp": "2026-04-16T11:22:00.386331"
+  },
+  {
+    "type": "bot",
+    "message": "Desculpe, n\u00e3o entendi. Pode reformular?",
+    "timestamp": "2026-04-16T11:22:00.397475"
+  },
+  {
+    "type": "user",
+    "message": "erro",
+    "timestamp": "2026-04-16T11:22:11.440777"
+  },
+  {
+    "type": "bot",
+    "message": "Tente reiniciar ou verificar sua conex\u00e3o.",
+    "timestamp": "2026-04-16T11:22:11.480820"
+  },
+  {
+    "type": "user",
+    "message": "chat bot?",
+    "timestamp": "2026-04-16T11:22:22.201851"
+  },
+  {
+    "type": "bot",
+    "message": "Desculpe, n\u00e3o entendi. Pode reformular?",
+    "timestamp": "2026-04-16T11:22:22.211697"
+  }
+]
